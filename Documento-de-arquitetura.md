@@ -3,4 +3,13 @@
 Este documento possui como finalidade a elucidação das questões relacionadas à implementação arquitetural do projeto Escola-X, desenvolvido nas disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portfólios e Projetos de Software, que possui como cliente principal a diretoria da escola CEM 01 do Gama.
 ## 1.2 escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
-#2 Visão dos casos de uso
+# 2 Visão dos casos de uso
+
+## 2.1 Atores de Casos de Uso
+
+## 2.2 Descrições de Caso de Uso
+# 3 Visão Lógica
+## 3.1 Classe
+![Diagrama sem nome drawio](https://github.com/Mardhone/chaves/assets/123989682/fe8d7314-591a-45ac-beb6-ca3857d385f3)
+
+
