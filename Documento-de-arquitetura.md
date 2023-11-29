@@ -15,5 +15,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 ## 3.2.1 Cartão CRC
 ![Captura de tela de 2023-11-29 09-21-42](https://github.com/Mardhone/chaves/assets/123989682/0d77499e-bf49-43a9-b53c-7e3720bfd7a4)
+## 3.2.2
+**Classe:** Posse
 
-
+**Responsabilidade:** cadastrar() - Cadastrar a posse de uma chave para um usuário.
