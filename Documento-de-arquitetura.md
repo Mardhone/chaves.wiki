@@ -4,6 +4,7 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 ## 1.2 escopo
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 # 2 Visão dos casos de uso
+![Diagrama sem nome drawio](https://github.com/Mardhone/chaves/assets/123989682/bfddafe1-f8b1-4a61-a511-19152a8c50f9)
 
 ## 2.1 Atores de Casos de Uso
 
