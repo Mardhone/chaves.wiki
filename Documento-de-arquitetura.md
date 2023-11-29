@@ -13,4 +13,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 3.1 Classe
 ![Diagrama sem nome drawio](https://github.com/Mardhone/chaves/assets/123989682/fe8d7314-591a-45ac-beb6-ca3857d385f3)
 
+## 3.2.1 Cartão CRC
+![Captura de tela de 2023-11-29 09-21-42](https://github.com/Mardhone/chaves/assets/123989682/0d77499e-bf49-43a9-b53c-7e3720bfd7a4)
+
 
