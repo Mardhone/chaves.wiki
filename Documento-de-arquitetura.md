@@ -15,7 +15,27 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 ## 3.2.1 Cartão CRC
 ![Captura de tela de 2023-11-29 09-21-42](https://github.com/Mardhone/chaves/assets/123989682/0d77499e-bf49-43a9-b53c-7e3720bfd7a4)
-## 3.2.2
-**Classe:** Posse
-
+## 3.2.2 Lógica de responsabilidades 
+**Classe:** Posse  
 **Responsabilidade:** cadastrar() - Cadastrar a posse de uma chave para um usuário.
+* Criar um objeto usuário com os Dados Repassados.
+* Criar um objeto Chave com os dados repassados.
+* Verificar se o usuário existe.
+* Verificar se a chave existe.
+* Verificar se a chave esta disponível.
+* verificar autorização do usuário para a posse da chave.  
+  
+**Responsabilidade:** emaberto() - Listar as chaves não devolvidas.  
+* verificar as posses sem data de devolução.
+* criar uma lista de posses em aberto 
+* Verificar se o usuário existe.
+* Verificar se a chave existe.
+* Exibir os dados dos usuários e das chaves da lista de posses em aberto.
+
+**Responsabilidade:** retirar() - 
+
+**Responsabilidade:** notificar() - 
+
+**Responsabilidade:** transferir() - 
+
+**Responsabilidade:** pesquisar() - 
