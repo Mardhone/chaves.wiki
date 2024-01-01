@@ -1,7 +1,11 @@
 # Histórias de usuário
-| identificador | História | Pontuação |
-| :---         |     :---:      |          ---: |
-| US01   | eu como  aluno gostaria de ter acesso as chaves com mais facilitação |   0  |
-| US02    | eu como  segurança da guarita gostaria o controle de quem pega as chaves |   0  |
-| US03    | eu como monitor gostaria de ter o acesso as informações de quem pega as chaves(matricula e etc...) |   0  |
 
+| Identificador | História de Usuário                                                                                                                                                                     | Pontuação |
+| :---          | :---------------------------------- | ---:      |
+| US01          | Como aluno, eu quero poder solicitar autorização remotamente para usar o laboratório quando o professor ou monitor não estiver disponível no campus, para que eu possa acessar o laboratório de informática sem depender da presença física do professor. |          |
+| US02          | Como aluno, eu quero receber notificações sobre a localização do professor ou monitor responsável pelo laboratório, para que eu saiba a quem pedir autorização quando precisar usar o laboratório.                                            |           |
+| US03          | Como professor, eu quero poder autorizar remotamente um aluno para usar o laboratório, para que os alunos não dependam da minha presença física no campus.                                                                                     |           |
+| US04          | Como monitor de laboratório, eu quero poder registrar a troca de posse da chave quando assumir o turno, para que haja um registro claro de quem está responsável pela chave a qualquer momento.                                                  |           |
+| US05          | Como pessoal da limpeza, eu quero receber a chave do laboratório no início do turno e registrá-la ao devolvê-la, para garantir um controle adequado da chave durante as operações de limpeza.    |           |
+| US06         | Como professor, eu quero poder acessar um registro completo de todas as transações de chaves, incluindo autorizações, trocas de posse, perdas ou roubos, para garantir uma auditoria eficaz do sistema.                               |           |
+| US07          | Como aluno, eu quero poder visualizar um calendário de disponibilidade do laboratório, mostrando os horários em que o laboratório estará aberto e quais monitores estarão de plantão, para facilitar o planejamento das minhas atividades.                 |           |
